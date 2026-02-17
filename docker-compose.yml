@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  gpt-app:
+    build: .
+    volumes:
+      - .:/app
+    tty: true
+    stdin_open: true
